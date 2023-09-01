@@ -286,4 +286,7 @@ Example:
 
 For requesting inclusion and requesting cleanup or deletion, please check this [form](https://docs.google.com/forms/d/1SJAym1gJuQaeQkLw2UJCps3UOKD9fdlfdzIb7JnVcc4/edit?hl=en&pli=1) (Sign-in Required). 
 
+I hope this guide will be helpful for you as you make an effort to contribute here!
+ 
+
 
