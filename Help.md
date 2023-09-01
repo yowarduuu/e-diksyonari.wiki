@@ -16,7 +16,9 @@ For compounds and multiple-word terms, only terms no longer than three words are
 For example, the following are the terms we usually don't accept:
 
 >    *úod na nása súpot* ‘caseworm’
+> 
 >    *úod na nakapipinsálà* ‘harmful worm’
+>
 >    *úod na mabuhók* ‘hairy worm’
 
 Multiple-word terms composed of more than three words are ignored if they are just word-for-word translations of their English equivalent. 
@@ -30,7 +32,9 @@ For neologisms or newly created terms, more discussions are necessary. If the te
 For example, the following are the terms we won't accept:
  
 >    *úod na makulít* ‘annoying worm’
+>
 >    *úod na maliít* ‘small worm’
+>
 >    *úod na tamád* ‘lazy worm’
 
 1.1. Singular and Plural forms
@@ -41,7 +45,8 @@ There are various ways to pluralize words in each language. Most languages tend 
 
 In some languages, reduplication is used to pluralize. Here, the first syllable or first letter of the word is repeated to create a plural form. Look at these examples from the Sambál language, where they utilize the first letter of the word plus the infix *aw*:
 
->    *kalibangbang* ‘butterfly’ 
+>    *kalibangbang* ‘butterfly’
+> 
 >    *kawkalibangbang* ‘butterflies’ 
 
 It is very crucial to identify both singular and plural forms to help everyone in using the terms.
@@ -61,8 +66,11 @@ Choices:
 Only accurate and variant spellings are permitted. Correct spellings are those that adhere to the rules outlined in dictionaries and grammar guides that have been produced for a particular language. In addition, historical or regional variations are not misspellings.
  
 >    *ouor* — obsolete (Spanish-based orthography)
+>
 >    *uwor* — obsolete
+>
 >    *uwod* — obsolete 
+>
 >    *uod* — current spelling 
 
 Each language has a unique sound system, and each sound is expressed differently in different languages. As long as possible, please try to follow specific rules designed for your language.
@@ -84,22 +92,27 @@ In most languages, the primary stress occurs on either the final or the penultim
 Example:
 
 >    *bayaran* /baˈjaɾan/ ‘to pay’
+>
 >    *bayaran* /baja'ɾan/ ‘for hire’
 
 Using this pronunciation key, these words would be written as:
 
 >    ba‧YA‧ran
+>
 >    ba‧ya‧RAN
 
-   b) *use ⟨q⟩ to indicate a glottal stop*
+   b) *use* ⟨q⟩ *to indicate a glottal stop*
 
 Example: 
 
 Both mag-alala, kinaban, tala, and tala contains a glottal stop /ʔ/.
 
 >    *tala* /ˈtalaʔ/ ‘star’
+>
 >    *tala* /taˈlaʔ/ ‘list; record’
+>
 >    *mag-alala* /maɡʔalaˈla/ ‘to worry’
+>
 >    *kinaban* /kinaʔˈban/ ‘world’
 
 In general, a glottal stop is unwritten if it occurs between two vowels or if it is present at both the beginning and end of a word. We use a hyphen ⟨-⟩ if it is present between a consonant and a vowel. 
@@ -107,43 +120,51 @@ In general, a glottal stop is unwritten if it occurs between two vowels or if it
 Using this pronunciation key, these words would be written as:
 
 >    TA‧laq
+>
 >    ta‧LAq
+>
 >    magqa‧la‧LA
+>
 >    ki‧naq‧BAN
 
-   c) *use diaeresis or an umlaut (¨) above ⟨e⟩ to indicate a schwa /ə/ sound*
+   c) *use diaeresis or an umlaut* (¨) *above* ⟨e⟩ *to indicate a schwa* /ə/ *sound*
 
 Schwa is a phoneme that occurs natively in many languages spoken in the Philippines, such as Kinaray-a, Məranaw, and Pangasinan. 
 
 Both the ⟨e⟩ in the words *butterfly* and *caterpillar* are schwa sounds. Using this pronunciation key, these words would be written as: 
 
 >    BA‧tër‧flay 
+>
 >    KA‧tër‧pi‧lar*
 
 *In Philippine English, the final ⟨a⟩ is not pronounced as a schwa sound.
 
-   d) *use colon (:) to indicate a lengthened vowel*
+   d) *use colon* (:) *to indicate a lengthened vowel*
 
 In some languages, vowel length is phonemic. However, it also occurs as a byproduct of elision or deletion of the /l/ sound or other consonants.
 
 Example:
 
 >    *úlod* > *ūd* ‘worm’
+>
 >    *baláy* > *bāy* ‘house’ 
   
 Using this pronunciation key, these words would be written as:
 
 >    u:d
+>
 >    ba:y
       
 Additionally, in some languages, plural forms are distinguished by the length of the penultimate vowel or other syllables.
 
 >    *manuː* ‘bird’ 
+>
 >    *maːnuː* ‘birds’
 
 Using this pronunciation key, these words would be written as:
 
 >    manu:
+>
 >    ma:nu:
 
 5. Language 
@@ -179,32 +200,54 @@ Images and audio files necessary for verification are permitted. Images are rest
 The form should look like this: 
 
 1. Word 
+
 1.a. Singular and Plural forms
+
 1.b. Vitality
+
 2. Spelling
+
 3. Meaning 
+
 4. Pronunciation 
+
 5. Language
+
 5.a. Dialect
+
 5.b. Areas where the term is utilized
+
 6. Additional information 
+
 6.a. Ethnographic information 
+
 6.b. Species IDs
+
 6.c. Origin of the term
 
 Example:
 
 > 1. butterfly 
+>
 > 1.1. butterfly (singular), butterflies (plural)
+>
 > 1.2. Common
 > 2. butterfly 
+>
 > 3. a flying insect
+>
 > 4. /ˈbʌtəɹflaɪ/ or BA.tër.flay
+]
 > 5. English 
+>
 > 5.1. Philippine English 
+>
 > 5.2. Philippines 
+>
 > 6.1. Most Filipinos believe that a butterfly is the reincarnation of a departed loved one.
+>
 > 6.2. Order Lepidoptera 
+>
 > 6.3. From American English “butterfly.” Maybe because butterflies were thought to steal milk and milk products during the Middle Ages, or because most of them (esp. yellow or sulfur butterflies) are butter-colored.
 
 ## Requesting cleanup or deletion
@@ -214,19 +257,29 @@ When requesting cleanup or deletion, always indicate the word and the language (
 The form should look like this: 
 
 1. Word
+
 2. Language 
+
 2.a. Dialect
+
 2.b. Areas where the term is utilized
+
 3. Purpose 
+
 4. Reason 
 
 Example:
 
 > 1. batterfly
+>
 > 2. English
+>
 > 2.a. Philippine English
+>
 > 2.b. Philippines
+>
 > 3. Cleanup
+>
 > 4. The term is spelled incorrectly. Please change to “butterfly.”
 
 ### Forms
