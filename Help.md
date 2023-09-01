@@ -1,6 +1,6 @@
 All terms from natural, constructed, and reconstructed languages are acceptable. However, it is important that the term meet our attestation requirements before inclusion. If you see an entry you think needs review, please nominate it for cleanup or deletion.
 
-# Requesting for inclusion 
+## Requesting for inclusion 
 
 The following details are critical in determining whether or not a term should be included in the dictionary. When requesting for inclusion, please make sure to follow our prescribed format:
 
